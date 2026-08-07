@@ -1,0 +1,12 @@
+﻿Test,Algorithm,Expected,Observed,Passed
+Constant preservation,Nearest Neighbor,all pixels = 128,range 128-128,True
+Identity scale,Nearest Neighbor,equal to input,max error 0,True
+Output shape,Nearest Neighbor,10x14,10x14,True
+Constant preservation,Bilinear,all pixels = 128,range 128-128,True
+Identity scale,Bilinear,equal to input,max error 0,True
+Output shape,Bilinear,10x14,10x14,True
+Constant preservation,Bicubic,all pixels = 128,range 128-128,True
+Identity scale,Bicubic,equal to input,max error 0,True
+Output shape,Bicubic,10x14,10x14,True
+Weight normalization,Bilinear,sum = 1,1.000000000000,True
+Kernel normalization,Bicubic,sum = 1,1.000000000000,True
