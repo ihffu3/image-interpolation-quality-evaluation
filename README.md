@@ -1,10 +1,16 @@
-# Image Interpolation and Quality Evaluation
+<img src="docs/visual/banner.svg" width="100%" alt="Image interpolation and quality evaluation" />
 
-## Overview
+<p align="center"><a href="#implementation">Methods</a> &nbsp;·&nbsp; <a href="#evaluation">Metrics</a> &nbsp;·&nbsp; <a href="results/figures/peppers_error_maps.png">Error maps</a> &nbsp;·&nbsp; <a href="#usage">Run</a> &nbsp;·&nbsp; <a href="https://github.com/ihffu3">Yuchang Zhu</a></p>
 
-This project implements three classic image-enlargement methods and connects them to a reproducible evaluation pipeline. It focuses on algorithm implementation, modular Python code, and validation with recorded image-quality results.
+<h1 align="center">Image interpolation and quality evaluation</h1>
 
-![Interpolation comparison](results/figures/peppers_comparison.png)
+<p align="center"><strong>3 interpolation methods</strong> · 2× restoration · MSE, PSNR and SSIM</p>
+
+Nearest-neighbor, bilinear and bicubic interpolation are implemented directly in NumPy. The same evaluation pipeline compares each restored image with the original grayscale reference.
+
+[![Peppers comparison](results/figures/peppers_comparison.png)](results/figures/peppers_comparison.png)
+
+[Compare Mandrill](results/figures/mandrill_comparison.png) · [Explore error maps](results/figures/peppers_error_maps.png) · [Validation records](results/metrics/validation_results.csv)
 
 ## Features
 
